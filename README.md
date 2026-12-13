@@ -2,7 +2,7 @@ microsoft AKS Store Demo
 (https://github.com/Azure-Samples/aks-store-demo?tab=readme-ov-file)
 를 기반으로 한
 
-트릭컬 서버 프로그래머 포트 폴리오입니다.
+서버 프로그래머 포트 폴리오입니다.
 
 Docker
 Azure
